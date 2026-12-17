@@ -5,6 +5,8 @@ A token-efficient MCP server that lets Claude (or any MCP client) operate Window
 desk reads windows through UI Automation and returns them as short text lines, not screenshots.
 After each action it returns only what changed in the UI. This keeps token use low and makes each step fast.
 
+![Claude writes a Word page through desk in one act call](demo-word.gif)
+
 Tested on Windows 11 with Notepad, Paint, Explorer, Calculator, Settings, Edge, Teams, Word, VS Code and Autodesk Inventor.
 
 > German setup guide: [ANLEITUNG.md](ANLEITUNG.md)
