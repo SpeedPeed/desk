@@ -1,0 +1,111 @@
+{
+ "startup": {
+  "med_ms": 265.7,
+  "max_ms": 268.3
+ },
+ "shutdown": {
+  "med_ms": 7.5,
+  "max_ms": 8.3
+ },
+ "tools/list": {
+  "bytes": 3198,
+  "instructions": 445
+ },
+ "wins": {
+  "med_ms": 1.1,
+  "max_ms": 4.4,
+  "bytes": 169
+ },
+ "act overhead": {
+  "med_ms": 51.1,
+  "max_ms": 120.8,
+  "bytes": 63
+ },
+ "shot w=1280": {
+  "med_ms": 74.2,
+  "max_ms": 150.7,
+  "bytes": 96881
+ },
+ "shot w=800": {
+  "med_ms": 61.2,
+  "max_ms": 73.5,
+  "bytes": 39904
+ },
+ "shot w=400": {
+  "med_ms": 63.0,
+  "max_ms": 63.2,
+  "bytes": 11032
+ },
+ "run notepad": {
+  "med_ms": 2104.8,
+  "max_ms": 2104.8
+ },
+ "ui notepad (first)": {
+  "med_ms": 84.3,
+  "max_ms": 84.3
+ },
+ "ui notepad": {
+  "med_ms": 75.0,
+  "max_ms": 77.8,
+  "bytes": 1460
+ },
+ "ui find": {
+  "med_ms": 76.6,
+  "max_ms": 77.1,
+  "bytes": 102
+ },
+ "type 200 chars": {
+  "med_ms": 355.2,
+  "max_ms": 355.2
+ },
+ "typek 38 chars": {
+  "med_ms": 2004.6,
+  "max_ms": 2004.6
+ },
+ "key 2 combos": {
+  "med_ms": 504.3,
+  "max_ms": 504.3
+ },
+ "act+diff (1 change)": {
+  "med_ms": 309.3,
+  "max_ms": 309.3,
+  "bytes": 254,
+  "full_ui_bytes": 1895
+ },
+ "read full text": {
+  "med_ms": 1.0,
+  "max_ms": 1.0
+ },
+ "read by \"name\"": {
+  "med_ms": 80.4,
+  "max_ms": 97.1
+ },
+ "typed text correct": {
+  "ok": true
+ },
+ "waitfor (present)": {
+  "med_ms": 327.2,
+  "max_ms": 327.2
+ },
+ "if+unless": {
+  "med_ms": 544.9,
+  "max_ms": 544.9
+ },
+ "ui find role": {
+  "med_ms": 81.4,
+  "max_ms": 100.3,
+  "bytes": 919,
+  "lines": 15
+ },
+ "ui win= background": {
+  "med_ms": 155.7,
+  "max_ms": 155.7,
+  "lines": "44/44"
+ },
+ "idle cpu border off": {
+  "pct": 0.31
+ },
+ "idle cpu border on": {
+  "pct": 1.88
+ }
+}

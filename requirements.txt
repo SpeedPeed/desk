@@ -1,0 +1,4 @@
+uiautomation==2.0.29
+comtypes>=1.5
+mss>=10.2
+pillow>=12
